@@ -1,0 +1,54 @@
+# ===============================
+# Python & Virtual Environment
+# ===============================
+venv/
+.env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+
+# ===============================
+# Pytest & Reports
+# ===============================
+.cache/
+reports/
+report.html
+*.log
+
+# ===============================
+# Playwright
+# ===============================
+.playwright/
+test-results/
+trace.zip
+*.zip
+*.png
+*.jpg
+*.jpeg
+screenshots/
+
+# ===============================
+# IDE & Editor Settings
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.bak
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# Miscellaneous
+# ===============================
+*.egg-info/
+dist/
+build/
